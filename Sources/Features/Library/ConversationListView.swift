@@ -2,8 +2,8 @@ import SwiftUI
 import SwiftData
 
 struct ConversationListView: View {
-    @Environment(\\.modelContext) private var modelContext
-    @Query(sort: \\Conversation.updatedAt, order: .reverse)
+    @Environment(\.modelContext) private var modelContext
+    @Query(sort: \Conversation.updatedAt, order: .reverse)
     private var conversations: [Conversation]
 
     var body: some View {
