@@ -8,7 +8,7 @@ final class Conversation {
     var createdAt: Date
     var updatedAt: Date
 
-    @Relationship(deleteRule: .cascade, inverse: \\ChatMessage.conversation)
+    @Relationship(deleteRule: .cascade, inverse: \ChatMessage.conversation)
     var messages: [ChatMessage] = []
 
     init(title: String = "New Chat") {
