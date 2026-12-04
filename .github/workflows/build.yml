@@ -49,5 +49,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Siri-unsigned-ipa
-          path: SiriAIPort-unsigned.ipa
+          path: Siri-unsigned.ipa
           if-no-files-found: error
