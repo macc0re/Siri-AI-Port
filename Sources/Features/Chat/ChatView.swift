@@ -2,7 +2,7 @@ import SwiftUI
 import SwiftData
 
 struct ChatView: View {
-    @Environment(\\.modelContext) private var modelContext
+    @Environment(\.modelContext) private var modelContext
     let conversation: Conversation
     @State private var draft = ""
 
