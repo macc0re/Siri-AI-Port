@@ -22,6 +22,9 @@ jobs:
       - name: Install XcodeGen
         run: brew install xcodegen
 
+      - name: Prepare app icon
+        run: sips -z 1024 1024 Assets.xcassets/AppIcon.appiconset/AppIcon.jpg
+
       - name: Generate Xcode project
         run: xcodegen generate
 
